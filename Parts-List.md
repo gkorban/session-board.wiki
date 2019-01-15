@@ -17,7 +17,8 @@
 | DC5V 8Amp power supply with 2.1mm x 5.5mm male plug | 1 per station | See sizing notes | [Link](https://www.amazon.com/ALITOVE-Converter-Transformer-5-5x2-1mm-100V-240V/dp/B078RZBL8X) |
 | Solder |  |  |  | 
 
-Tools
+
+# Tools
 * Soldering iron and precision tip ([example](https://www.amazon.com/gp/product/B000B607OC/ref=ppx_yo_dt_b_asin_title_o01__o00_s00))
 * Drill
 * Spade-type drill bits - 11mm, 12mm, 13mm (for making holes in plastic enclosure)
