@@ -13,7 +13,15 @@
 | Hookup wire 22AWG | | | [Link](https://www.adafruit.com/product/1311) |
 | 18AWG/3-wire cable | 6 - 10 feet per station | | [Link](https://www.amazon.com/gp/product/B01M62HEPU/ref=ppx_yo_dt_b_asin_title_o01__o00_s00) |
 | 3/32 in. Heat-shrink tubing | ~2 in. per station | | [Link](https://www.homedepot.com/p/Gardner-Bender-3-32-in-Heat-Shrink-Tubing-8-Pack-HST-093B/202797272) |
-| Spade-type drill bits - 11mm, 12mm, 13mm | 1 ea. | if metric sizes aren't available, use the closest smaller standard bit and enlarge with a utility knife or sandpaper | [Link](https://www.amazon.com/11-20mm-Drill-Shank-Woodworking-Spade/dp/B071KX23QG) |
 | 3/16 in. project board (or similar) | 1 per panel |  |  |
 | DC5V 8Amp power supply with 2.1mm x 5.5mm male plug | 1 per station | See sizing notes | [Link](https://www.amazon.com/ALITOVE-Converter-Transformer-5-5x2-1mm-100V-240V/dp/B078RZBL8X) |
-| 1/16 in. drill bit |  |  |  |
+| Solder |  |  |  | 
+
+Tools
+* Soldering iron and precision tip ([example](https://www.amazon.com/gp/product/B000B607OC/ref=ppx_yo_dt_b_asin_title_o01__o00_s00))
+* Drill
+* Spade-type drill bits - 11mm, 12mm, 13mm (for making holes in plastic enclosure)
+* 1/16 in. drill bit (for wire holes in panel board)
+* Very small flat-head screwdriver (for arduino shield screw terminals)
+* Utility knife
+* Cigarette lighter or heat gun
