@@ -15,8 +15,8 @@
 | 3/32 in. Heat-shrink tubing | ~2 in. per station | | [Link](https://www.homedepot.com/p/Gardner-Bender-3-32-in-Heat-Shrink-Tubing-8-Pack-HST-093B/202797272) |
 | 3/16 in. project board (or similar) | 1 per panel |  |  |
 | DC5V 8Amp power supply with 2.1mm x 5.5mm male plug | 1 per station | See sizing notes | [Link](https://www.amazon.com/ALITOVE-Converter-Transformer-5-5x2-1mm-100V-240V/dp/B078RZBL8X) |
-| XLR panel-mount 3-pin jack | 1 per station |  | [Link](https://www.amazon.com/dp/B017C1JCTO) |
-| XLR 3-pin jack | 1 per station |  | [Link](https://www.amazon.com/CableCreation-2-PACK-Microphone-Connector-Housing/dp/B0118UODRQ/ref=sr_1_25_sspa) |
+| XLR 3-pin male panel-mount jack | 1 per station |  | [Link](https://www.amazon.com/dp/B017C1JCTO) |
+| XLR 3-pin female jack | 1 per station |  | [Link](https://www.amazon.com/CableCreation-2-PACK-Microphone-Connector-Housing/dp/B0118UODRQ/ref=sr_1_25_sspa) |
 | Solder |  |  |  | 
 
 
