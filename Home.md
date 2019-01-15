@@ -12,8 +12,8 @@ I designed and built these session boards for use at the Judo Winter Nationals w
 
 ## Assumptions
 ### Operation
-* The session number and match number both start at one and advance by one per button push.
-* The match number can be reduced by one per button push.
+* The session number and match number both start at one and advance by one per button push (blue and green buttons respectively).
+* The match number can be reduced by one per button push (red button).
 * Holding a button will continuously advance or reduce the session or match number.
 * The maximum value for the session number is 9 and for the match number is 99.  Both the session number and match number will cycle back to one if advanced past their maximum value.
 * The session digit is currently configured to be blue, and the match number red.  Both are currently set to operate at about 75% brightness.  The color and brightness of the digits can be configured in the Arduino sketch code, but any changes will have to be re-uploaded to the Arduino.
