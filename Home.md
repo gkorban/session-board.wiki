@@ -19,11 +19,11 @@ I designed and built these session boards for use at the Judo Winter Nationals w
 * The session digit is currently configured to be blue, and the match number red.  Both are currently set to operate at about 75% brightness.  The color and brightness of the digits can be configured in the Arduino sketch code, but any changes will have to be re-uploaded to the Arduino.
 
 ### Sizing
-Digits in this design are 9.5 inches high and 5 inches wide (13 pixels x 6 pixels), which is easily readable at 150 ft, using the red color.  This sizing wasn't based on any science or calculation - just a guess at what would be most appropriate for our use.  If this seems like overkill for your purposes, you can easily tweak the design and code and to make them smaller which would save money on LED's, and allow you to use a smaller (and cheaper) power supply.
+Digits in this design are 9.5 inches high and 5 inches wide (13 pixels x 6 pixels), which is easily readable at 100 - 150 ft, using the red color.  This sizing wasn't based on any science or calculation - just a guess at what would be most appropriate for our use.  If this seems like overkill for your purposes, you can easily tweak the design and code and to make them smaller which would save money on LED's, and allow you to use a smaller (and cheaper) power supply.
 
 ### Sizing the Power Supply
-Each LED uses a maximum of 20mA per color (Red, Green, Blue).  We decided to use only one color at a time, so our power calculations looked like this:
+Each LED pixel uses a maximum of 20mA per color (Red, Green, Blue).  So at maximum brightness, a white pixel (red + green + blue) will draw 60mA.  We decided to use only one color at a time, so our power calculations looked like this:
 
 `20mA per pixel X 44 pixels per digit X 3 digits per panel X 3 panels per station = 7.92 Amps.`
 
-We ended up configuring the displays to operate at about 75% power, so we probably could have gotten away with 6A power supply, but didn't make that change until after we bought the power supplies.
+We ended up configuring the displays to operate at about 75% power, so we probably could have gotten away with 6A power supply, but didn't make that adjustment until after we bought the power supplies.
